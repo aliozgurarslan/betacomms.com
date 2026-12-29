@@ -218,21 +218,27 @@ body .consent button{background:var(--ink);color:var(--bg);border-color:var(--in
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)mark(screens.indexOf(e.target));});},{threshold:.5});
     screens.forEach(function(s){io.observe(s);});
   }
-  var edits=[].slice.call(document.querySelectorAll('main h1,main h2,main p:not(.next),main .practices li'));
+  var edits=[].slice.call(document.querySelectorAll('main h1,main h2,main p:not(.next),main .practices li')).filter(function(el){return !el.closest('footer');});
   edits.forEach(function(el){
     el.setAttribute('contenteditable','true');el.setAttribute('spellcheck','false');
-    var orig=el.innerHTML,timer=null;
+    var orig=el.textContent,timer=null,typing=null;
+    function endOf(){var r=document.createRange();r.selectNodeContents(el);r.collapse(false);put(r,el);}
+    function retype(){
+      if(typing)return;
+      el.setAttribute('contenteditable','false');el.blur();getSelection().removeAllRanges();
+      el.style.minHeight=el.offsetHeight+'px';
+      var i=0,step=Math.max(6,Math.min(28,Math.round(2200/orig.length)));
+      el.textContent='';endOf();
+      typing=setInterval(function(){
+        i+=1;el.textContent=orig.slice(0,i);endOf();
+        if(i>=orig.length){clearInterval(typing);typing=null;el.style.minHeight='';el.setAttribute('contenteditable','true');setTimeout(function(){home(current);},700);}
+      },step);
+    }
     el.addEventListener('input',function(){
       clearTimeout(timer);
-      timer=setTimeout(function(){
-        if(el.innerHTML===orig)return;
-        el.classList.add('resetting');
-        setTimeout(function(){el.innerHTML=orig;el.classList.remove('resetting');el.blur();getSelection().removeAllRanges();home(current);},600);
-      },3000);
+      timer=setTimeout(function(){if(el.textContent!==orig)retype();},3000);
     });
   });
-  document.fonts&&document.fonts.ready.then(function(){home(current);});
-  home(current);
   var d=document.getElementById('contact'),f=document.getElementById('form'),b=document.getElementById('send'),s=document.getElementById('status');
   document.querySelectorAll('[data-open]').forEach(function(el){el.onclick=function(){d.showModal();};});
   document.getElementById('close').onclick=function(){d.close();};
