@@ -6,6 +6,16 @@
 <title>BETA: Research, Strategy, and Communications</title>
 <meta name="description" content="BETA is an independent strategy, research, and design consultancy. Research, strategy, and communications for government, consulting, technology and AI, mobility, and finance.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23313238'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='42' fill='%235aa391'%3Eβ%3C/text%3E%3C/svg%3E">
+<link rel="canonical" href="https://betacomms.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BETA">
+<meta property="og:title" content="BETA: Research, Strategy, and Communications">
+<meta property="og:description" content="An independent consultancy partnering with leaders facing complex challenges">
+<meta property="og:url" content="https://betacomms.com/">
+<meta property="og:image" content="https://betacomms.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400&family=Spectral:wght@500&display=swap" rel="stylesheet">
@@ -39,6 +49,7 @@ h2{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:24px;line-heig
 .why .networks{margin-top:20px;display:flex;flex-direction:column;gap:8px}
 .why .networks p{font-size:14px;line-height:22px}
 .why .networks .list{font-size:13px;line-height:21px}
+.legal a,.note a{color:inherit}
 .legal{font-size:13px;line-height:20px;color:var(--text2);margin:auto 0 0}
 dialog{border:0;padding:0;background:transparent;max-width:none;max-height:none}
 dialog::backdrop{background:rgba(10,11,13,.75)}
@@ -110,7 +121,7 @@ textarea{min-height:110px;resize:vertical}
     </div>
   </section>
 
-  <p class="legal">BETA Communication Design Ltd. Registered in England and Wales, company no. 13118362.</p>
+  <p class="legal">BETA Communication Design Ltd. Registered in England and Wales, company no. 13118362. <a href="/privacy.html">Privacy and cookies</a></p>
 </main>
 
 <dialog id="contact" aria-labelledby="contact-title">
@@ -126,7 +137,7 @@ textarea{min-height:110px;resize:vertical}
       <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
       <button class="btn" type="submit" id="send">Send message</button>
       <p class="status" id="status" aria-live="polite"></p>
-      <p class="note">We use these details only to reply to you.</p>
+      <p class="note">We use these details only to reply to you. <a href="/privacy.html">Privacy notice</a></p>
     </form>
   </div>
 </dialog>
@@ -136,6 +147,7 @@ textarea{min-height:110px;resize:vertical}
   var d=document.getElementById('contact'),f=document.getElementById('form'),b=document.getElementById('send'),s=document.getElementById('status');
   document.getElementById('open').onclick=function(){d.showModal();};
   document.getElementById('close').onclick=function(){d.close();};
+  if(location.hash==='#contact')d.showModal();
   d.addEventListener('click',function(e){if(e.target===d)d.close();});
   f.addEventListener('submit',function(e){
     e.preventDefault();

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy and cookies: BETA</title>
+<meta name="description" content="How BETA Communication Design Ltd handles personal information and cookies on betacomms.com.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23313238'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='42' fill='%235aa391'%3Eβ%3C/text%3E%3C/svg%3E">
+<link rel="canonical" href="https://betacomms.com/privacy.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400&family=Spectral:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--page:#313238;--text:#f2f2f2;--text2:#b8bcd1;--sea:#5aa391;--rule:#5b5e68;--ink:#16171a}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--page);color:var(--text);font-family:"Hanken Grotesk",system-ui,sans-serif;font-size:16px;line-height:24px;-webkit-font-smoothing:antialiased}
+.field{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.layer{position:absolute;top:-4%;left:-6%;width:112%;height:108%;will-change:transform;animation:drift 38.3s ease-in-out infinite alternate}
+.l2{animation-duration:50.4s;animation-delay:-17.4s;animation-direction:alternate-reverse}
+.l3{animation-duration:62.6s;animation-delay:-39.1s}
+@keyframes drift{from{transform:translate3d(-3%,-1.2%,0)}to{transform:translate3d(3%,1.2%,0)}}
+@media (prefers-reduced-motion:reduce){.layer{animation:none;will-change:auto}}
+main{position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:48px;min-height:100vh;display:flex;flex-direction:column;gap:64px}
+.wordmark{font-family:Spectral,Georgia,serif;font-weight:500;font-size:36px;line-height:1;margin:0}
+h1{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:68px;line-height:1.08;margin:0;max-width:860px}
+.intro{display:flex;flex-direction:column;gap:32px}
+.lede{font-size:18px;line-height:28px;color:var(--text2);max-width:560px;margin:0}
+.btn{display:inline-block;background:var(--sea);color:var(--ink);font-weight:600;font-size:16px;padding:12px 24px;border:0;border-radius:4px;cursor:pointer;font-family:inherit;width:max-content}
+.btn:hover{background:#6fb3a1}
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+.col{border-top:1px solid var(--rule);padding-top:24px;display:flex;flex-direction:column;gap:12px}
+.eyebrow{font-weight:600;font-size:12px;line-height:16px;letter-spacing:.22em;text-transform:uppercase;color:var(--text2);margin:0}
+h2{font-family:Newsreader,Georgia,serif;font-weight:400;font-size:24px;line-height:1.25;margin:0}
+.col p,.why p{color:var(--text2);margin:0}
+.clients{border-top:1px solid var(--rule);padding-top:24px;display:flex;flex-direction:column;gap:16px}
+.names{font-family:Newsreader,Georgia,serif;font-size:24px;line-height:1.6;margin:0;max-width:900px}
+.why{border-top:1px solid var(--rule);padding-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.why h2{font-size:32px;line-height:1.2}
+.why .left{display:flex;flex-direction:column;gap:12px}
+.why .networks{margin-top:20px;display:flex;flex-direction:column;gap:8px}
+.why .networks p{font-size:14px;line-height:22px}
+.why .networks .list{font-size:13px;line-height:21px}
+.legal a,.note a{color:inherit}
+.legal{font-size:13px;line-height:20px;color:var(--text2);margin:auto 0 0}
+dialog{border:0;padding:0;background:transparent;max-width:none;max-height:none}
+dialog::backdrop{background:rgba(10,11,13,.75)}
+.modal{background:var(--page);width:min(90vw,520px);max-height:92vh;overflow:auto;padding:32px;border-radius:8px;color:var(--text);position:fixed;top:50%;left:50%;transform:translate(-50%,-50%)}
+.modal header{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}
+.modal header h2{font-size:32px}
+.close{background:none;border:0;color:var(--text2);font:inherit;cursor:pointer;padding:4px}
+.close:hover{color:var(--text)}
+form{display:flex;flex-direction:column;gap:16px}
+label{display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--text2)}
+input,textarea{background:#3b3c44;border:1px solid var(--rule);border-radius:4px;color:var(--text);font:inherit;font-size:16px;padding:10px 12px;width:100%}
+input:focus,textarea:focus{outline:2px solid var(--sea);outline-offset:0;border-color:var(--sea)}
+textarea{min-height:110px;resize:vertical}
+.note{font-size:13px;color:var(--text2);margin:0}
+.status{font-size:14px;color:var(--text2);margin:0;min-height:20px}
+@media (max-width:1199px){h1{font-size:52px}main{padding:40px 32px}.services{grid-template-columns:1fr}.why{grid-template-columns:1fr}}
+@media (max-width:809px){h1{font-size:40px}main{padding:32px 24px;gap:48px}.wordmark{font-size:30px}.names{font-size:20px}}
+</style>
+<style>main{max-width:760px}article{display:flex;flex-direction:column;gap:16px}article h1{font-size:40px}article h2{font-size:24px;margin-top:24px}article p,article li{color:var(--text2);margin:0}article ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px}article a,a.wordmark{color:var(--text)}a.wordmark{text-decoration:none}</style>
+</head>
+<body>
+<main>
+  <a class="wordmark" href="/">beta</a>
+  <article>
+    <h1>Privacy and cookies</h1>
+    <p>Last updated December 29, 2026.</p>
+    <p>BETA Communication Design Ltd (registered in England and Wales, company no. 13118362) is the controller of the personal information collected through betacomms.com. To reach us about your information, <a href="/#contact">use the contact form</a>.</p>
+    <h2>Information we collect</h2>
+    <p>When you send the contact form, we receive your name, email address, and message. We use them to reply to you and to handle any work that follows. Our lawful basis is our legitimate interest in answering enquiries.</p>
+    <p>We keep enquiries only as long as we need them for those purposes. We do not sell your information or use it for marketing without your agreement.</p>
+    <h2>Service providers</h2>
+    <ul>
+      <li>Formspree processes contact form submissions and emails them to us.</li>
+      <li>Google provides our email and serves the fonts on this website. Your browser sends your IP address to Google when it loads the fonts.</li>
+      <li>GitHub hosts this website and logs visitors’ IP addresses for security.</li>
+    </ul>
+    <p>These providers process information outside the United Kingdom, including in the United States. You can ask us about the safeguards that apply.</p>
+    <h2>Cookies</h2>
+    <p>This website sets no cookies and has no analytics or advertising trackers.</p>
+    <h2>Your rights</h2>
+    <p>You can ask for a copy of your information, ask us to correct or delete it, or object to or restrict our use of it.</p>
+    <p>To make a data protection complaint, <a href="/#contact">use the contact form</a>. We will acknowledge it within 30 days. You can also complain to the Information Commissioner’s Office at <a href="https://ico.org.uk/make-a-complaint/">ico.org.uk</a>.</p>
+  </article>
+  <p class="legal"><a href="/">Back to the home page</a></p>
+</main>
+</body>
+</html>
